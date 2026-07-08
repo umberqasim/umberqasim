@@ -24,9 +24,12 @@ An app that turns long recorded lectures into fast, interactive study material. 
 
 ## 🛠️ Tech Stack
 **Languages & Core:** Python, SQL, Linux (Ubuntu CLI), Git, REST APIs
+
 **Data & ML:** Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, Hugging Face, YOLOv8
+
 **Dashboards & DB:** Streamlit, MySQL, PostgreSQL, SQL Server, SQLite
-**Cloud:** AWS, Microsoft Azure AI
+
+**Cloud:** AWS
 
 ## 📜 Certifications
 - Microsoft Azure AI Fundamentals (AI-900) — 2026
