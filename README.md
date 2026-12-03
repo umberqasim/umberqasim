@@ -99,17 +99,6 @@ Role-based clinical data system for Admin, Doctor, and Researcher roles.
 </tr>
 </table>
 
-<h2 align="center">GitHub Analytics</h2>
-
-<p align="center">
-  <i>Turning ideas into intelligent AI solutions, one commit at a time.</i>
-</p>
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=umberqasim&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
 ---
 
 <h2 align="center">Contribution Snake</h2>
